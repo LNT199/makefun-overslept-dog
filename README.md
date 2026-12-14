@@ -7,6 +7,8 @@
 A tiny Python script that delivers one oversleeping excuse involving a very determined dog.
 It writes the line to `/output/entry.txt` and prints it to the terminal.
 
+The excuse works because the dog is not just an obstacle, he has his own agenda: a buried phone is treasure, and treasure gets guarded. Meanwhile the alarms do their job perfectly, ringing on schedule where no one can hear them, so the sleeper is innocent and the technology never failed.
+
 ## Run it
 
 ```bash
